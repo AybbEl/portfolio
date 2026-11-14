@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayoub El Aissati — portfolio systeem- en netwerkbeheer</title>
+  <meta name="description" content="Portfolio van Ayoub El Aissati, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn netwerk- en serverprojecten.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#E5F0FE] text-gray-900 min-h-screen flex flex-col">
+  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-[#9F0702] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">
+    Ga naar de inhoud
+  </a>
+  <header class="bg-white border-b border-gray-200">
+    <div class="max-w-7xl mx-auto p-4 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">
+        <img src="images/logo-ayb.jpg" alt="Logo AYB Systeem- en Netwerkbeheer" width="48" height="48" class="size-10 object-contain rounded">
+        <span class="font-bold text-xl text-[#9F0702]">AYB</span>
+      </a>
+      <input type="checkbox" id="menu-toggle" class="peer sr-only">
+      <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702]">
+        Menu
+      </label>
+      <nav aria-label="Hoofdnavigatie" class="hidden peer-checked:block w-full md:block md:w-auto mt-4 md:mt-0">
+        <ul class="flex flex-col md:flex-row gap-1 md:gap-2">
+          <li>
+            <a href="index.html" aria-current="page" class="block px-3 py-2 rounded bg-[#9F0702] text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Home</a>
+          </li>
+          <li>
+            <a href="portfolio.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Portfolio</a>
+          </li>
+          <li>
+            <a href="project.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Project</a>
+          </li>
+          <li>
+            <a href="contact.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <div class="max-w-7xl mx-auto p-4 md:p-6 w-full flex-1 grid grid-cols-1 lg:grid-cols-3 gap-6">
+    <main id="inhoud" class="lg:col-span-2 space-y-6">
+      <section class="bg-[url('../images/server-rack.jpg')] bg-cover bg-center bg-gray-800 bg-blend-multiply rounded-xl p-8 sm:p-12 text-white space-y-4">
+        <p class="text-xs uppercase tracking-widest text-[#BDB5A8] font-semibold">Systeem- en Netwerkbeheer</p>
+        <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">Netwerkinfrastructuren &amp; Serverbeheer</h1>
+        <p class="text-gray-200 max-w-xl text-sm sm:text-base leading-relaxed">
+          Gedreven en enthousiaste student met een focus op robuuste configuraties, datacenters en netwerkveiligheid.
+        </p>
+        <div>
+          <a href="portfolio.html" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#9F0702] text-white font-medium rounded-lg hover:bg-red-800 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+            <span>Bekijk mijn projecten</span>
+            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </section>
+      <section class="space-y-4">
+        <h2 class="text-2xl font-semibold tracking-tight text-gray-900">Uitgelichte Projecten</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow transition">
+            <img src="images/netwerk-switch.jpg" alt="Netwerk switch patchbekabeling" width="1024" height="576" class="w-full aspect-video object-cover">
+            <div class="p-4 space-y-2">
+              <h3 class="font-semibold text-lg text-gray-900">VLAN &amp; Routing Lab</h3>
+              <p class="text-sm text-gray-600">Configuratie en segmentatie van gescheiden netwerken via switches en routers.</p>
+              <a href="project.html" class="inline-block text-sm font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk project &rarr;</a>
+            </div>
+          </article>
+          <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow transition">
+            <img src="images/server-rack.jpg" alt="Server rack monitoring" width="1024" height="576" class="w-full aspect-video object-cover">
+            <div class="p-4 space-y-2">
+              <h3 class="font-semibold text-lg text-gray-900">Datacenter Rack Opbouw</h3>
+              <p class="text-sm text-gray-600">Installatie, kabelbeheer en servermonitoring in rack-omgevingen.</p>
+              <a href="project.html" class="inline-block text-sm font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk project &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <aside class="space-y-6">
+      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-4">
+        <h2 class="text-xl font-semibold text-gray-900 border-b border-gray-100 pb-2">Over Mij</h2>
+        <p class="text-sm text-gray-700 leading-relaxed">
+          Hallo, mijn naam is Ayoub, een gedreven en enthousiaste student Systeem- en Netwerkbeheer. Hoewel ik aan het begin van mijn carrière in de IT sta, breng ik een flinke dosis nieuwsgierigheid en doorzettingsvermogen mee.
+        </p>
+        <p class="text-sm text-gray-700 leading-relaxed">
+          Ik ben vastberaden om me te ontwikkelen tot een betrouwbare beheerder en hands-on ervaring op te doen met netwerkinfrastructuren, serverbeheer en troubleshooting.
+        </p>
+        <div class="pt-2">
+          <a href="contact.html" class="inline-flex items-center gap-2 text-sm font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">
+            <span>Neem contact op</span>
+            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/>
+              <path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <footer class="bg-white border-t border-gray-200 mt-auto">
+    <div class="max-w-7xl mx-auto p-4 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-600 gap-2">
+      <p>&copy; 2026 Ayoub &bull; AP Hogeschool Antwerpen</p>
+      <p>Systeem- en Netwerkbeheer</p>
+    </div>
+  </footer>
+</body>
+</html>
