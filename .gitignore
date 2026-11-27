@@ -1,3 +1,10 @@
 node_modules
 .DS_Store
 Thumbs.db
+
+# geen onderdeel van de website
+Images/
+Images.zip
+*.docx
+portfolio-main/
+portfolio-main.zip

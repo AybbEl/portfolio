@@ -10,6 +10,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/menu.js"></script>
+  <script defer src="js/portfolio.js"></script>
 </head>
 <body class="bg-[#E5F0FE] text-gray-900 min-h-screen flex flex-col">
   <!-- Skiplink -->
@@ -26,11 +28,20 @@
       <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702]">
         Menu
       </label>
-      <nav aria-label="Hoofdnavigatie" class="hidden peer-checked:block w-full md:block md:w-auto mt-4 md:mt-0">
+      <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto mt-4 md:mt-0">
         <ul class="flex flex-col md:flex-row gap-1 md:gap-2">
           <li><a href="index.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Home</a></li>
-          <li><a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded bg-[#9F0702] text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Portfolio</a></li>
-          <li><a href="project.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Project</a></li>
+          <li class="group relative">
+            <a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded bg-[#9F0702] text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Portfolio</a>
+            <ul class="pl-4 md:pl-0 md:absolute md:left-0 md:top-full md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-gray-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block">
+              <li><a href="project-thuisnetwerk.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Thuisnetwerk &amp; rack</a></li>
+              <li><a href="project-vlan.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">VLAN segmentatie</a></li>
+              <li><a href="project-linux-server.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Linux server</a></li>
+              <li><a href="project-firewall.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Firewall &amp; ACL</a></li>
+              <li><a href="project-nas-backup.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Opslag &amp; back-up</a></li>
+              <li><a href="project-netwerkanalyse.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Netwerkanalyse</a></li>
+            </ul>
+          </li>
           <li><a href="contact.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Contact</a></li>
         </ul>
       </nav>
@@ -42,68 +53,8 @@
         <h1 class="text-3xl font-semibold tracking-tight text-gray-900">Projecten Overzicht</h1>
         <p class="text-sm text-gray-600 mt-1">Praktijktaken, labo-opstellingen en beheeroplossingen.</p>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">      
-        <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm flex flex-col">
-          <img src="assets/images/server-rack.jpg" alt="Datacenter rack opbouw" width="1024" height="576" class="w-full aspect-video object-cover">
-          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
-            <div>
-              <h2 class="font-semibold text-base text-gray-900">Datacenter Rack Opbouw</h2>
-              <p class="text-xs text-gray-600">Montage en kabelbeheer van serverkasten en switches.</p>
-            </div>
-            <a href="project.html" class="text-xs font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk details &rarr;</a>
-          </div>
-        </article>
-        <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm flex flex-col">
-          <img src="assets/images/netwerk-switch.jpg" alt="Switch en VLAN segmentatie" width="1024" height="576" class="w-full aspect-video object-cover">
-          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
-            <div>
-              <h2 class="font-semibold text-base text-gray-900">VLAN Segmentatie</h2>
-              <p class="text-xs text-gray-600">Opzet van virtuele netwerken en poortbeveiliging.</p>
-            </div>
-            <a href="project.html" class="text-xs font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk details &rarr;</a>
-          </div>
-        </article>
-        <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm flex flex-col">
-          <img src="assets/images/server-rack.jpg" alt="Linux serverconfiguratie" width="1024" height="576" class="w-full aspect-video object-cover">
-          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
-            <div>
-              <h2 class="font-semibold text-base text-gray-900">Linux Server Config</h2>
-              <p class="text-xs text-gray-600">Beheer van services via Debian- en Ubuntu-terminals.</p>
-            </div>
-            <a href="project.html" class="text-xs font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk details &rarr;</a>
-          </div>
-        </article>
-        <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm flex flex-col">
-          <img src="assets/images/netwerk-switch.jpg" alt="Firewall labo" width="1024" height="576" class="w-full aspect-video object-cover">
-          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
-            <div>
-              <h2 class="font-semibold text-base text-gray-900">Firewall &amp; ACL Regels</h2>
-              <p class="text-xs text-gray-600">Pakketfiltering en routering tussen gescheiden netwerken.</p>
-            </div>
-            <a href="project.html" class="text-xs font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk details &rarr;</a>
-          </div>
-        </article>
-        <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm flex flex-col">
-          <img src="assets/images/server-rack.jpg" alt="NAS opslag en back-up" width="1024" height="576" class="w-full aspect-video object-cover">
-          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
-            <div>
-              <h2 class="font-semibold text-base text-gray-900">Opslag &amp; Backup (NAS)</h2>
-              <p class="text-xs text-gray-600">RAID-configuraties en geautomatiseerde back-upschema's.</p>
-            </div>
-            <a href="project.html" class="text-xs font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk details &rarr;</a>
-          </div>
-        </article>
-        <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm flex flex-col">
-          <img src="assets/images/netwerk-switch.jpg" alt="Wireshark netwerkanalyse" width="1024" height="576" class="w-full aspect-video object-cover">
-          <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
-            <div>
-              <h2 class="font-semibold text-base text-gray-900">Netwerkanalyse</h2>
-              <p class="text-xs text-gray-600">Packet inspection en troubleshooting van netwerkverkeer.</p>
-            </div>
-            <a href="project.html" class="text-xs font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Bekijk details &rarr;</a>
-          </div>
-        </article>
-      </div>
+      <p id="melding" role="status" class="text-sm text-gray-700">Projecten laden…</p>
+      <div id="lijst" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
     </main>
     <aside class="space-y-4">
       <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-3">
@@ -131,5 +82,18 @@
       <p>Systeem- en Netwerkbeheer</p>
     </div>
   </footer>
+
+  <template id="sjabloon">
+    <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm flex flex-col">
+      <img data-veld="afbeelding" src="assets/images/server-rack.jpg" alt="" width="1024" height="576" class="w-full aspect-video object-cover">
+      <div class="p-4 flex-1 flex flex-col justify-between space-y-2">
+        <div>
+          <h2 data-veld="titel" class="font-semibold text-base text-gray-900"></h2>
+          <p data-veld="samenvatting" class="text-xs text-gray-600"></p>
+        </div>
+        <a data-veld="link" href="portfolio.html" class="text-xs font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]"></a>
+      </div>
+    </article>
+  </template>
 </body>
 </html>

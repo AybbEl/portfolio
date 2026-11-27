@@ -10,6 +10,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+       integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+       integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script defer src="js/menu.js"></script>
+  <script defer src="js/contact-kaart.js"></script>
 </head>
 <body class="bg-[#E5F0FE] text-gray-900 min-h-screen flex flex-col">
   <!-- Skiplink conform richtlijnen -->
@@ -26,11 +32,20 @@
       <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702]">
         Menu
       </label>
-      <nav aria-label="Hoofdnavigatie" class="hidden peer-checked:block w-full md:block md:w-auto mt-4 md:mt-0">
+      <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto mt-4 md:mt-0">
         <ul class="flex flex-col md:flex-row gap-1 md:gap-2">
           <li><a href="index.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Home</a></li>
-          <li><a href="portfolio.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Portfolio</a></li>
-          <li><a href="project.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Project</a></li>
+          <li class="group relative">
+            <a href="portfolio.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Portfolio</a>
+            <ul class="pl-4 md:pl-0 md:absolute md:left-0 md:top-full md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-gray-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block">
+              <li><a href="project-thuisnetwerk.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Thuisnetwerk &amp; rack</a></li>
+              <li><a href="project-vlan.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">VLAN segmentatie</a></li>
+              <li><a href="project-linux-server.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Linux server</a></li>
+              <li><a href="project-firewall.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Firewall &amp; ACL</a></li>
+              <li><a href="project-nas-backup.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Opslag &amp; back-up</a></li>
+              <li><a href="project-netwerkanalyse.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Netwerkanalyse</a></li>
+            </ul>
+          </li>
           <li><a href="contact.html" aria-current="page" class="block px-3 py-2 rounded bg-[#9F0702] text-white font-semibold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Contact</a></li>
         </ul>
       </nav>
@@ -181,6 +196,11 @@
         <div class="pt-4 border-t border-gray-100">
           <img src="assets/images/netwerk-switch.jpg" alt="Werkplek en netwerkomgeving" width="1024" height="576" class="w-full aspect-video object-cover rounded-lg">
         </div>
+      </div>
+      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-3">
+        <h2 class="font-semibold text-lg text-gray-900 border-b border-gray-100 pb-2">Waar vind je mij?</h2>
+        <p class="text-sm text-gray-700">Ik studeer aan AP Hogeschool, campus Ellermanstraat in Antwerpen.</p>
+        <div id="kaart" class="relative z-0 h-72 rounded-lg"></div>
       </div>
     </aside>
   </div>

@@ -1,0 +1,44 @@
+[
+    {
+        "titel": "Thuisnetwerk & Rackconfiguratie",
+        "samenvatting": "Montage en kabelbeheer van een rack met patchpaneel, managed switch en VLAN's.",
+        "afbeelding": "assets/images/server-rack.jpg",
+        "alt": "Een rack met servers en netwerkkabels",
+        "link": "project-thuisnetwerk.html"
+    },
+    {
+        "titel": "VLAN Segmentatie",
+        "samenvatting": "Opzet van virtuele netwerken en poortbeveiliging.",
+        "afbeelding": "assets/images/netwerk-switch.jpg",
+        "alt": "Een switch met gekleurde netwerkkabels",
+        "link": "project-vlan.html"
+    },
+    {
+        "titel": "Linux Server Config",
+        "samenvatting": "Beheer van services via Debian- en Ubuntu-terminals.",
+        "afbeelding": "assets/images/werkplek-monitoring.jpg",
+        "alt": "Een werkplek met een terminal en monitoring op drie schermen",
+        "link": "project-linux-server.html"
+    },
+    {
+        "titel": "Firewall & ACL Regels",
+        "samenvatting": "Pakketfiltering en routering tussen gescheiden netwerken.",
+        "afbeelding": "assets/images/netwerk-switch.jpg",
+        "alt": "Netwerkapparatuur in een rack",
+        "link": "project-firewall.html"
+    },
+    {
+        "titel": "Opslag & Backup (NAS)",
+        "samenvatting": "RAID-configuraties en geautomatiseerde back-upschema's.",
+        "afbeelding": "assets/images/server-rack.jpg",
+        "alt": "Een serverruimte met opslagservers",
+        "link": "project-nas-backup.html"
+    },
+    {
+        "titel": "Netwerkanalyse",
+        "samenvatting": "Packet inspection en troubleshooting van netwerkverkeer.",
+        "afbeelding": "assets/images/werkplek-monitoring.jpg",
+        "alt": "Schermen met grafieken van netwerkverkeer",
+        "link": "project-netwerkanalyse.html"
+    }
+]
