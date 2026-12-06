@@ -3,8 +3,8 @@ node_modules
 Thumbs.db
 
 # geen onderdeel van de website
-Images/
-Images.zip
+/Images/
+/Images.zip
 *.docx
 portfolio-main/
 portfolio-main.zip
