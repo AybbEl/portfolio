@@ -5,96 +5,104 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Thuisnetwerk &amp; rackconfiguratie — Ayoub El Aissati</title>
   <meta name="description" content="Hoe ik een thuisnetwerk opbouwde met een rack, managed switch, VLAN-segmentatie en firewallregels.">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#9F0702" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/dark-mode.js"></script>
+  <script defer src="js/script.js"></script>
   <script defer src="js/menu.js"></script>
 </head>
-<body class="bg-[#E5F0FE] text-gray-900 min-h-screen flex flex-col">
+<body class="bg-[#E5F0FE] text-gray-900 flex flex-col dark:bg-gray-900 dark:text-gray-100">
   <!-- Skiplink -->
-  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-[#9F0702] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">
+  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-[#9F0702] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:focus-visible:outline-blue-300">
     Ga naar de inhoud
   </a>
-  <header class="bg-white border-b border-gray-200">
+  <header class="bg-white border-b border-gray-200 dark:bg-gray-800 dark:border-gray-700">
     <div class="max-w-7xl mx-auto p-4 flex items-center justify-between">
-      <a href="index.html" class="flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">
-        <img src="assets/images/logo-ayb.jpg" alt="Logo AYB Systeem- en Netwerkbeheer" width="48" height="48" class="size-10 object-contain rounded">
-        <span class="font-bold text-xl text-[#9F0702]">AYB</span>
+      <a href="index.html" class="flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:focus-visible:outline-blue-300">
+        <img src="assets/images/logo-ayb.webp" alt="Logo AYB Systeem- en Netwerkbeheer" width="96" height="96" class="size-10 object-contain rounded">
+        <span class="font-bold text-xl text-[#9F0702] dark:text-gray-100">AYB</span>
       </a>
       <input type="checkbox" id="menu-toggle" class="peer sr-only">
-      <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702]">
+      <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702] dark:border-gray-700 dark:hover:bg-gray-600">
         Menu
       </label>
       <nav aria-label="Hoofdmenu" class="hidden peer-checked:block w-full md:block md:w-auto mt-4 md:mt-0">
         <ul class="flex flex-col md:flex-row gap-1 md:gap-2">
-          <li><a href="index.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Home</a></li>
+          <li><a href="index.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Home</a></li>
           <li class="group relative">
-            <a href="portfolio.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Portfolio</a>
-            <ul class="pl-4 md:pl-0 md:absolute md:left-0 md:top-full md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-gray-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block">
-              <li><a href="project-thuisnetwerk.html" aria-current="page" class="block rounded px-3 py-2 text-sm font-bold text-[#9F0702] hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Thuisnetwerk &amp; rack</a></li>
-              <li><a href="project-vlan.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">VLAN segmentatie</a></li>
-              <li><a href="project-linux-server.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Linux server</a></li>
-              <li><a href="project-firewall.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Firewall &amp; ACL</a></li>
-              <li><a href="project-nas-backup.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Opslag &amp; back-up</a></li>
-              <li><a href="project-netwerkanalyse.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Netwerkanalyse</a></li>
+            <a href="portfolio.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Portfolio</a>
+            <ul class="pl-4 md:pl-0 md:absolute md:left-0 md:top-full md:z-10 md:hidden md:min-w-56 md:rounded-lg md:border md:border-gray-200 md:bg-white md:p-2 md:shadow md:group-hover:block md:group-focus-within:block dark:border-gray-700 dark:bg-gray-800">
+              <li><a href="project-thuisnetwerk.html" aria-current="page" class="block rounded px-3 py-2 text-sm font-bold text-[#9F0702] hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Thuisnetwerk &amp; rack</a></li>
+              <li><a href="project-vlan.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">VLAN segmentatie</a></li>
+              <li><a href="project-linux-server.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Linux server</a></li>
+              <li><a href="project-firewall.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Firewall &amp; VPN</a></li>
+              <li><a href="project-nas-backup.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Opslag &amp; back-up</a></li>
+              <li><a href="project-netwerkanalyse.html" class="block rounded px-3 py-2 text-sm text-gray-800 hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Netwerkanalyse</a></li>
             </ul>
           </li>
-          <li><a href="contact.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">Contact</a></li>
+          <li><a href="contact.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Contact</a></li>
+          <li><button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Donkere modus</button></li>
         </ul>
       </nav>
     </div>
   </header>
   <div class="max-w-7xl mx-auto p-4 md:p-6 w-full flex-1 grid grid-cols-1 lg:grid-cols-3 gap-6">  
     <main id="inhoud" class="lg:col-span-2 space-y-6">
-      <figure class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm space-y-2">
-        <img src="assets/images/server-rack.jpg" alt="Datacenter rack en netwerkinfrastructuur" width="1024" height="576" class="w-full aspect-video object-cover rounded-lg">
-        <figcaption class="text-xs text-gray-500">Overzicht van het centrale rack met kabelgeleiding en actieve componenten.</figcaption>
+      <h1 class="text-3xl font-semibold tracking-tight text-gray-900 dark:text-gray-100">Thuisnetwerk &amp; Rackconfiguratie</h1>
+      <figure class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm space-y-2 dark:bg-gray-800 dark:border-gray-700">
+        <img src="assets/images/server-rack.webp" alt="Datacenter rack en netwerkinfrastructuur" width="1200" height="670" class="w-full aspect-video object-cover rounded-lg">
+        <figcaption class="text-xs text-gray-500 dark:text-gray-300">Overzicht van het centrale rack met kabelgeleiding en actieve componenten.</figcaption>
       </figure>
 
-      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-4">
-        <h1 class="text-3xl font-semibold tracking-tight text-gray-900">Thuisnetwerk &amp; Rackconfiguratie</h1>       
+      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-4 dark:bg-gray-800 dark:border-gray-700">
         <div class="space-y-2">
-          <h2 class="text-lg font-semibold text-gray-800">Probleemstelling</h2>
-          <p class="text-sm text-gray-700 leading-relaxed">
+          <h2 class="text-lg font-semibold text-gray-800 dark:text-gray-100">Probleemstelling</h2>
+          <p class="text-sm text-gray-700 leading-relaxed dark:text-gray-300">
             Voor dit project was een veilige en gestructureerde netwerkinfrastructuur vereist. Werkstations, IoT-apparaten en gastverkeer moesten volledig van elkaar geïsoleerd worden via VLAN-segmentatie en gerichte firewallregels.
           </p>
         </div>
         <div class="space-y-2">
-          <h2 class="text-lg font-semibold text-gray-800">Stappenplan &amp; Implementatie</h2>
-          <ul class="space-y-2 text-sm text-gray-700">
+          <h2 class="text-lg font-semibold text-gray-800 dark:text-gray-100">Stappenplan &amp; Implementatie</h2>
+          <ul class="space-y-2 text-sm text-gray-700 dark:text-gray-300">
             <li class="flex items-center gap-2">
-              <svg class="size-4 text-green-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <svg class="size-4 text-blue-700 dark:text-blue-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
               <span>Montage van het patchpaneel en de managed gigabit-switch in het rack.</span>
             </li>
             <li class="flex items-center gap-2">
-              <svg class="size-4 text-green-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <svg class="size-4 text-blue-700 dark:text-blue-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
               <span>Segmentatie in afzonderlijke VLAN's (Management, Werk, IoT en Gasten).</span>
             </li>
             <li class="flex items-center gap-2">
-              <svg class="size-4 text-green-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+              <svg class="size-4 text-blue-700 dark:text-blue-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
               <span>Configuratie van firewall-ACL's en verificatie via pakketanalyse.</span>
             </li>
           </ul>
         </div>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <figure class="bg-white p-3 rounded-xl border border-gray-200 shadow-sm space-y-1">
-          <img src="assets/images/netwerk-switch.jpg" alt="Detail van patch switch kabels" width="1024" height="576" class="w-full aspect-video object-cover rounded-lg">
-          <figcaption class="text-xs text-gray-500">Detail van de gestructureerde RJ45-patchbekabeling.</figcaption>
+      <div class="grid grid-cols-2 gap-4">
+        <figure class="bg-white p-3 rounded-xl border border-gray-200 shadow-sm space-y-1 dark:bg-gray-800 dark:border-gray-700">
+          <img src="assets/images/netwerk-switch.webp" loading="lazy" alt="Detail van patch switch kabels" width="1200" height="670" class="w-full aspect-video object-cover rounded-lg">
+          <figcaption class="text-xs text-gray-500 dark:text-gray-300">Detail van de gestructureerde RJ45-patchbekabeling.</figcaption>
         </figure>
-        <figure class="bg-white p-3 rounded-xl border border-gray-200 shadow-sm space-y-1">
-          <img src="assets/images/server-rack.jpg" alt="Server rack indicatoren" width="1024" height="576" class="w-full aspect-video object-cover rounded-lg">
-          <figcaption class="text-xs text-gray-500">Statusverificatie van poorten en interfaces.</figcaption>
+        <figure class="bg-white p-3 rounded-xl border border-gray-200 shadow-sm space-y-1 dark:bg-gray-800 dark:border-gray-700">
+          <img src="assets/images/server-rack.webp" loading="lazy" alt="Server rack indicatoren" width="1200" height="670" class="w-full aspect-video object-cover rounded-lg">
+          <figcaption class="text-xs text-gray-500 dark:text-gray-300">Statusverificatie van poorten en interfaces.</figcaption>
         </figure>
       </div>
-      <p><a href="portfolio.html" class="text-sm font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702]">&larr; Terug naar het portfolio</a></p>
+      <p><a href="portfolio.html" class="text-sm font-semibold text-[#9F0702] hover:underline rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:focus-visible:outline-blue-300">&larr; Terug naar het portfolio</a></p>
     </main>
     <aside class="space-y-4">
-      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-3">
-        <h2 class="font-semibold text-lg text-gray-900 border-b border-gray-100 pb-2">Specificaties</h2>
-        <ul class="text-sm space-y-2 text-gray-700">
+      <div class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-3 dark:bg-gray-800 dark:border-gray-700">
+        <h2 class="font-semibold text-lg text-gray-900 border-b border-gray-100 pb-2 dark:text-gray-100 dark:border-gray-700">Specificaties</h2>
+        <ul class="text-sm space-y-2 text-gray-700 dark:text-gray-300">
           <li><strong>Hardware:</strong> Managed Switch L2/L3</li>
           <li><strong>Bekabeling:</strong> Cat6 UTP RJ45</li>
           <li><strong>Segmenten:</strong> 4 afzonderlijke VLAN's</li>
@@ -104,9 +112,9 @@
       </div>
     </aside>
   </div>
-  <footer class="bg-white border-t border-gray-200 mt-auto">
-    <div class="max-w-7xl mx-auto p-4 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-600 gap-2">
-      <p>&copy; 2026 Ayoub &bull; AP Hogeschool Antwerpen</p>
+  <footer class="bg-white border-t border-gray-200 dark:bg-gray-800 dark:border-gray-700">
+    <div class="max-w-7xl mx-auto p-4 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-600 gap-2 dark:text-gray-300">
+      <p>&copy; <span data-jaar>2026</span> Ayoub El Aissati &bull; AP Hogeschool Antwerpen</p>
       <p>Systeem- en Netwerkbeheer</p>
     </div>
   </footer>

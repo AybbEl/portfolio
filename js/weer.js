@@ -21,7 +21,7 @@ fetch("https://api.open-meteo.com/v1/forecast?latitude=51.22&longitude=4.40&curr
         const blok = weerSjabloon.content.cloneNode(true);
         blok.querySelector('[data-veld="temperatuur"]').textContent = data.current.temperature_2m + " " + data.current_units.temperature_2m;
         blok.querySelector('[data-veld="wind"]').textContent = data.current.wind_speed_10m + " " + data.current_units.wind_speed_10m;
-        blok.querySelector('[data-veld="tijd"]').textContent = data.current.time.replace("T", " ");
+        blok.querySelector('[data-veld="tijd"]').textContent = data.current.time;
         weerLijst.append(blok);
     })
     .catch(fout => {
