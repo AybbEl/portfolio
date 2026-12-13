@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projecten — Ayoub El Aissati, systeem- en netwerkbeheer</title>
   <meta name="description" content="Overzicht van mijn projecten: VLAN's, routing, rackopbouw, Linux-servers, firewalls en netwerkanalyse.">
+  <link rel="canonical" href="https://ayoub-elaissati.netlify.app/portfolio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:site_name" content="Ayoub El Aissati">
+  <meta property="og:title" content="Projecten, systeem- en netwerkbeheer">
+  <meta property="og:description" content="Overzicht van mijn projecten: VLAN's, routing, rackopbouw, Linux-servers, firewalls en netwerkanalyse.">
+  <meta property="og:url" content="https://ayoub-elaissati.netlify.app/portfolio.html">
+  <meta property="og:image" content="https://ayoub-elaissati.netlify.app/assets/images/delen-1200x630.jpg">
+  <meta property="og:image:alt" content="Ayoub El Aissati, student systeem- en netwerkbeheer, met de tekst Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -21,7 +31,6 @@
   <script defer src="js/portfolio.js"></script>
 </head>
 <body class="bg-[#E5F0FE] text-gray-900 flex flex-col dark:bg-gray-900 dark:text-gray-100">
-  <!-- Skiplink -->
   <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-[#9F0702] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:focus-visible:outline-blue-300">
     Ga naar de inhoud
   </a>
@@ -31,7 +40,7 @@
         <img src="assets/images/logo-ayb.webp" alt="Logo AYB Systeem- en Netwerkbeheer" width="96" height="96" class="size-10 object-contain rounded">
         <span class="font-bold text-xl text-[#9F0702] dark:text-gray-100">AYB</span>
       </a>
-      <input type="checkbox" id="menu-toggle" class="peer sr-only">
+      <input type="checkbox" id="menu-toggle" aria-label="Menu openen" class="peer sr-only">
       <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702] dark:border-gray-700 dark:hover:bg-gray-600">
         Menu
       </label>
@@ -50,7 +59,11 @@
             </ul>
           </li>
           <li><a href="contact.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Contact</a></li>
-          <li><button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Donkere modus</button></li>
+          <li><button type="button" id="modus-knop" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">
+            <svg class="size-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="hidden size-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8Z"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <span id="modus-tekst" class="sr-only">Donkere modus</span>
+          </button></li>
         </ul>
       </nav>
     </div>
@@ -68,6 +81,17 @@
       </div>
       <p id="melding" role="status" class="text-sm text-gray-700 dark:text-gray-300">Projecten laden…</p>
       <div id="lijst" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4"></div>
+      <noscript>
+        <p class="text-sm text-gray-700 dark:text-gray-300">Mijn projecten:</p>
+        <ul class="mt-2 list-disc pl-6 text-sm">
+          <li><a href="project-thuisnetwerk.html" class="text-blue-700 underline dark:text-blue-300">Thuisnetwerk &amp; Rackconfiguratie</a></li>
+          <li><a href="project-vlan.html" class="text-blue-700 underline dark:text-blue-300">VLAN Segmentatie</a></li>
+          <li><a href="project-linux-server.html" class="text-blue-700 underline dark:text-blue-300">Linux Server Config</a></li>
+          <li><a href="project-firewall.html" class="text-blue-700 underline dark:text-blue-300">Firewall &amp; VPN met pfSense</a></li>
+          <li><a href="project-nas-backup.html" class="text-blue-700 underline dark:text-blue-300">Opslag &amp; Backup (NAS)</a></li>
+          <li><a href="project-netwerkanalyse.html" class="text-blue-700 underline dark:text-blue-300">Netwerkanalyse</a></li>
+        </ul>
+      </noscript>
     </main>
     <aside class="space-y-4">
       <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm space-y-3 dark:bg-gray-800 dark:border-gray-700">

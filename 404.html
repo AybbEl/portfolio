@@ -30,7 +30,7 @@
         <img src="https://ayoub-elaissati.netlify.app/assets/images/logo-ayb.webp" alt="Logo AYB Systeem- en Netwerkbeheer" width="96" height="96" class="size-10 object-contain rounded">
         <span class="font-bold text-xl text-[#9F0702] dark:text-gray-100">AYB</span>
       </a>
-      <input type="checkbox" id="menu-toggle" class="peer sr-only">
+      <input type="checkbox" id="menu-toggle" aria-label="Menu openen" class="peer sr-only">
       <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702] dark:border-gray-700 dark:hover:bg-gray-600">
         Menu
       </label>
@@ -49,7 +49,11 @@
             </ul>
           </li>
           <li><a href="https://ayoub-elaissati.netlify.app/contact.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Contact</a></li>
-          <li><button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Donkere modus</button></li>
+          <li><button type="button" id="modus-knop" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">
+            <svg class="size-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="hidden size-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8Z"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <span id="modus-tekst" class="sr-only">Donkere modus</span>
+          </button></li>
         </ul>
       </nav>
     </div>

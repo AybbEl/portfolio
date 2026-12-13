@@ -1,11 +1,12 @@
 const html = document.documentElement;
 const knop = document.getElementById("modus-knop");
+const knopTekst = document.getElementById("modus-tekst");
 
-// zet de pagina in de donkere of lichte stand en pas de tekst van de knop aan
+// zet de pagina in de donkere of lichte stand en pas de verborgen tekst van de knop aan
 function zetModus(donker) {
     html.classList.toggle("dark", donker);
-    if (knop) {
-        knop.textContent = donker ? "Lichte modus" : "Donkere modus";
+    if (knopTekst) {
+        knopTekst.textContent = donker ? "Lichte modus" : "Donkere modus";
     }
 }
 

@@ -5,6 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ayoub El Aissati — portfolio systeem- en netwerkbeheer</title>
   <meta name="description" content="Portfolio van Ayoub El Aissati, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn netwerk- en serverprojecten.">
+  <link rel="canonical" href="https://ayoub-elaissati.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_BE">
+  <meta property="og:site_name" content="Ayoub El Aissati">
+  <meta property="og:title" content="Ayoub El Aissati — portfolio systeem- en netwerkbeheer">
+  <meta property="og:description" content="Portfolio van Ayoub El Aissati, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn netwerk- en serverprojecten.">
+  <meta property="og:url" content="https://ayoub-elaissati.netlify.app/">
+  <meta property="og:image" content="https://ayoub-elaissati.netlify.app/assets/images/delen-1200x630.jpg">
+  <meta property="og:image:alt" content="Ayoub El Aissati, student systeem- en netwerkbeheer, met de tekst Portfolio">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ayoub El Aissati",
+      "url": "https://ayoub-elaissati.netlify.app/",
+      "jobTitle": "Student systeem- en netwerkbeheer",
+      "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "AP Hogeschool Antwerpen"
+      },
+      "knowsAbout": [
+          "netwerkinfrastructuren",
+          "serverbeheer",
+          "netwerkveiligheid"
+      ],
+      "sameAs": [
+          "https://github.com/AybbEl"
+      ]
+  }
+  </script>
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -30,7 +61,7 @@
         <img src="assets/images/logo-ayb.webp" alt="Logo AYB Systeem- en Netwerkbeheer" width="96" height="96" class="size-10 object-contain rounded">
         <span class="font-bold text-xl text-[#9F0702] dark:text-gray-100">AYB</span>
       </a>
-      <input type="checkbox" id="menu-toggle" class="peer sr-only">
+      <input type="checkbox" id="menu-toggle" aria-label="Menu openen" class="peer sr-only">
       <label for="menu-toggle" class="cursor-pointer px-3 py-2 border rounded border-gray-300 md:hidden hover:bg-gray-100 text-sm font-semibold focus-within:ring-2 focus-within:ring-[#9F0702] dark:border-gray-700 dark:hover:bg-gray-600">
         Menu
       </label>
@@ -49,7 +80,11 @@
             </ul>
           </li>
           <li><a href="contact.html" class="block px-3 py-2 rounded text-gray-800 hover:bg-gray-100 font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Contact</a></li>
-          <li><button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-2 text-sm font-semibold text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">Donkere modus</button></li>
+          <li><button type="button" id="modus-knop" class="flex size-10 items-center justify-center rounded-full bg-gray-200 text-gray-900 hover:bg-gray-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9F0702] dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 dark:focus-visible:outline-blue-300">
+            <svg class="size-5 dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="hidden size-5 dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8Z"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+            <span id="modus-tekst" class="sr-only">Donkere modus</span>
+          </button></li>
         </ul>
       </nav>
     </div>
@@ -58,7 +93,7 @@
     <main id="inhoud" class="lg:col-span-2 space-y-6">
       <section class="bg-[url('../assets/images/server-rack.webp')] bg-cover bg-center bg-gray-800 bg-blend-multiply rounded-xl p-8 sm:p-12 text-white space-y-4">
         <p class="text-xs uppercase tracking-widest text-[#BDB5A8] font-semibold">Systeem- en Netwerkbeheer</p>
-        <h1 class="text-3xl sm:text-4xl font-semibold tracking-tight">Netwerkinfrastructuren &amp; Serverbeheer</h1>
+        <h1 class="text-2xl sm:text-4xl font-semibold tracking-tight">Netwerk&shy;infrastructuren &amp; Serverbeheer</h1>
         <p class="text-gray-200 max-w-xl text-sm sm:text-base leading-relaxed">
           Gedreven en enthousiaste student met een focus op robuuste configuraties, datacenters en netwerkveiligheid.
         </p>
@@ -72,8 +107,25 @@
           </a>
         </div>
       </section>
+      <section aria-labelledby="wie-titel" class="bg-white p-6 rounded-xl border border-gray-200 shadow-sm space-y-4 dark:bg-gray-800 dark:border-gray-700">
+        <h2 id="wie-titel" class="text-lg font-semibold text-gray-800 dark:text-gray-100">Wie ben ik?</h2>
+        <p class="text-sm text-gray-700 leading-relaxed dark:text-gray-300">Ik ben <strong class="font-semibold text-gray-900 dark:text-gray-100">Ayoub El Aissati</strong>, student <strong class="font-semibold text-gray-900 dark:text-gray-100">systeem- en netwerkbeheer</strong> aan <strong class="font-semibold text-gray-900 dark:text-gray-100">AP Hogeschool Antwerpen</strong>. In mijn opleiding leer ik hoe netwerken, servers en hun beveiliging in elkaar zitten, en hoe je ze zo opzet dat ze betrouwbaar blijven werken. Ik leer het liefst door te doen: een rack bekabelen, een switch instellen of een server stap voor stap online brengen.</p>
+        <p class="text-sm text-gray-700 leading-relaxed dark:text-gray-300">Op deze site verzamel ik de projecten die ik tijdens mijn opleiding maak. Bij elk project leg ik uit wat het probleem was, welke stappen ik zette en wat het resultaat was. Zo zie je niet alleen <strong class="font-semibold text-gray-900 dark:text-gray-100">wat</strong> ik kan, maar ook <strong class="font-semibold text-gray-900 dark:text-gray-100">hoe</strong> ik werk.</p>
+        <p class="text-sm text-gray-700 leading-relaxed dark:text-gray-300">Mijn doel is uit te groeien tot een <strong class="font-semibold text-gray-900 dark:text-gray-100">betrouwbare beheerder</strong> met veel praktijkervaring in netwerkinfrastructuren, serverbeheer en troubleshooting. Daarom schrijf ik bij elk labo op wat ik instelde en hoe ik het testte, met schermafbeeldingen erbij. Zo kan ik een opstelling later herhalen, een fout sneller terugvinden en mijn werk duidelijk uitleggen aan anderen.</p>
+        <h2 class="text-lg font-semibold text-gray-800 dark:text-gray-100">Waar werk ik aan?</h2>
+        <p class="text-sm text-gray-700 leading-relaxed dark:text-gray-300">Mijn projecten draaien rond vier thema's:</p>
+        <ul class="list-disc space-y-2 pl-6 text-sm text-gray-700 dark:text-gray-300">
+          <li><strong class="font-semibold text-gray-900 dark:text-gray-100">Netwerken:</strong> virtuele netwerken (VLAN's) opzetten op een managed switch, poorten beveiligen en gescheiden netwerken met elkaar verbinden via switches en routers.</li>
+          <li><strong class="font-semibold text-gray-900 dark:text-gray-100">Servers:</strong> services beheren op Debian en Ubuntu, volledig via de terminal.</li>
+          <li><strong class="font-semibold text-gray-900 dark:text-gray-100">Beveiliging:</strong> firewallregels maken in pfSense, een VPN-verbinding opzetten met OpenVPN en DNS-vragen laten filteren door AdGuard Home.</li>
+          <li><strong class="font-semibold text-gray-900 dark:text-gray-100">Opslag en analyse:</strong> RAID-configuraties en automatische back-ups instellen, en netwerkverkeer onderzoeken om problemen op te sporen.</li>
+        </ul>
+        <h2 class="text-lg font-semibold text-gray-800 dark:text-gray-100">Hoe is deze site gemaakt?</h2>
+        <p class="text-sm text-gray-700 leading-relaxed dark:text-gray-300">Ook deze website is een project. Ik bouwde ze met <strong class="font-semibold text-gray-900 dark:text-gray-100">HTML</strong>, <strong class="font-semibold text-gray-900 dark:text-gray-100">Tailwind CSS</strong> en <strong class="font-semibold text-gray-900 dark:text-gray-100">JavaScript</strong>. De projecten op de portfoliopagina komen uit een JSON-bestand, de kaart op de contactpagina gebruikt <strong class="font-semibold text-gray-900 dark:text-gray-100">Leaflet</strong> en het weer haal ik live op via een API. De site staat online op <strong class="font-semibold text-gray-900 dark:text-gray-100">Netlify</strong>, en elke wijziging gaat eerst via <strong class="font-semibold text-gray-900 dark:text-gray-100">GitHub</strong>. Je kan ze bekijken in een lichte en een donkere stand, en ze werkt op een gsm, een tablet en een laptop.</p>
+      </section>
       <section class="space-y-4">
         <h2 class="text-2xl font-semibold tracking-tight text-gray-900 dark:text-gray-100">Uitgelichte Projecten</h2>
+        <p class="text-sm text-gray-700 leading-relaxed dark:text-gray-300">Hieronder vind je twee projecten waar ik veel uit leerde. Alle zes projecten staan op de <strong class="font-semibold text-gray-900 dark:text-gray-100">portfoliopagina</strong>.</p>
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
           <article class="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow dark:bg-gray-800 dark:border-gray-700">
             <img src="assets/images/netwerk-switch.webp" loading="lazy" alt="Netwerk switch patchbekabeling" width="1200" height="670" class="w-full aspect-video object-cover">

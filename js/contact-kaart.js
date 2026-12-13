@@ -1,4 +1,4 @@
-const kaart = L.map("kaart").setView([51.23009, 4.41616], 16);
+const kaart = L.map("kaart").setView([51.21375, 4.44011], 16);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19,
@@ -13,7 +13,7 @@ const logo = L.icon({
     popupAnchor: [0, -26]
 });
 
-L.marker([51.23009, 4.41616], { icon: logo, alt: "AP Hogeschool, campus Ellermanstraat", title: "AP Hogeschool, campus Ellermanstraat" })
+L.marker([51.21375, 4.44011], { icon: logo, alt: "De Roma in Borgerhout", title: "De Roma in Borgerhout" })
     .addTo(kaart)
-    .bindPopup("AP Hogeschool, campus Ellermanstraat")
+    .bindPopup("De Roma, Turnhoutsebaan 286, Borgerhout")
     .openPopup();
